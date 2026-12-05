@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "mode": "master",
+  "prNumber": null,
+  "ref": "master",
+  "sha": "efde4418984d05c9509e16d5b43c6a873c95c03a",
+  "commitUrl": "https://gitcode.com/cann/asc-devkit/commit/efde4418984d05c9509e16d5b43c6a873c95c03a",
+  "builtAt": "2026-12-05T14:22:32Z",
+  "buildDurationMs": 305497,
+  "stats": {
+    "totalBytes": 390825271,
+    "fileCount": 24768,
+    "directoryCount": 506,
+    "pageCount": 3904,
+    "pageBytes": 128700411,
+    "imageCount": 1384,
+    "imageBytes": 110026772,
+    "imageTypes": {
+      "PNG": {
+        "count": 1362,
+        "bytes": 106256195
+      },
+      "SVG": {
+        "count": 22,
+        "bytes": 3770577
+      }
+    },
+    "jsCount": 7939,
+    "jsBytes": 93980148,
+    "cssCount": 8,
+    "cssBytes": 298678,
+    "searchCount": 8017,
+    "searchBytes": 14786297,
+    "otherCount": 3516,
+    "otherBytes": 43032965,
+    "otherTypes": {
+      "JSON": {
+        "count": 6,
+        "bytes": 24222662
+      },
+      "MD": {
+        "count": 3496,
+        "bytes": 18167547
+      },
+      "WOFF2": {
+        "count": 14,
+        "bytes": 642756
+      }
+    }
+  }
+}
